@@ -1,0 +1,9 @@
+module aisco.product.mosquebuild {
+    requires aisco.program.core;
+    requires aisco.program.activity;
+    requires aisco.program.periodic;
+    requires aisco.financialreport.core;
+    requires aisco.financialreport.income;
+    requires aisco.sponsor.core;
+    requires aisco.sponsor.finansial;
+}

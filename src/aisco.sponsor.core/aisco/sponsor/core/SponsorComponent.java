@@ -32,6 +32,6 @@ public abstract class SponsorComponent implements Sponsor {
 
     @Override
     public void processContribution() {
-        System.out.println("Processing generic contribution for " + name);
+        System.out.println("Sponsor Terdaftar: " + name);
     }
 }

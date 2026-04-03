@@ -32,7 +32,7 @@ function gen_class()
 {
 FILE="$DIR/FinancialReportImpl.java"
 cp src/$1/aisco/financialreport/frequency/FinancialReportImpl.java $DIR/FinancialReportImpl.java
-sed -i "1s/.*/package $MOD;/" $FILE
+sed -i '' "1s/.*/package $MOD;/" $FILE
 }
 
 MOD=$1

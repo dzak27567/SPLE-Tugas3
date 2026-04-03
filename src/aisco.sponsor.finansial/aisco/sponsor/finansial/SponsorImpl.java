@@ -1,8 +1,5 @@
 package aisco.sponsor.finansial;
 
-import aisco.sponsor.core.SponsorComponent;
-import aisco.sponsor.core.SponsorDecorator;
-
 public class SponsorImpl extends SponsorDecorator {
     private double fundingAmount;
 
@@ -23,6 +20,6 @@ public class SponsorImpl extends SponsorDecorator {
         if (sponsor != null) {
             sponsor.processContribution();
         }
-        System.out.println("Processing finansial contribution: Menerima dana sebesar Rp" + fundingAmount + " dari Sponsor.");
+        System.out.printf("Bentuk Kontribusi (Finansial): Rp%,.0f\n", fundingAmount);
     }
 }
