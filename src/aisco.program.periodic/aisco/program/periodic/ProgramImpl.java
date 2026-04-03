@@ -1,5 +1,8 @@
 package aisco.program.periodic;
 
+import aisco.program.core.ProgramComponent;
+import aisco.program.core.ProgramDecorator;
+
 public class ProgramImpl extends ProgramDecorator {
     private String periodType;
 

@@ -1,5 +1,8 @@
 package aisco.sponsor.finansial;
 
+import aisco.sponsor.core.SponsorComponent;
+import aisco.sponsor.core.SponsorDecorator;
+
 public class SponsorImpl extends SponsorDecorator {
     private double fundingAmount;
 
